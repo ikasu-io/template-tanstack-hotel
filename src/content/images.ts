@@ -1,12 +1,12 @@
 // Every photo on the site, by name, with its alt text. Content files refer
 // to these names ("image: 'stube'"). A new photo: put the JPEG in
 // src/assets/ and add one line here. The build turns each into WebP in
-// three widths, and the browser picks the one that fits the screen.
+// four widths, and the browser picks the one that fits the screen.
 
 type Picture = { sources: Record<string, string>; img: { src: string; w: number; h: number } }
 
 const files = import.meta.glob<Picture>('../assets/*.jpg', {
-  query: { w: '640;1024;1600', format: 'webp', as: 'picture' },
+  query: { w: '480;768;1024;1600', format: 'webp', quality: '70', as: 'picture' },
   import: 'default',
   eager: true,
 })
