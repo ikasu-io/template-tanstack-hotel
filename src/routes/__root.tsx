@@ -3,6 +3,9 @@ import type { ReactNode } from 'react'
 import { createRootRoute, HeadContent, Outlet, Scripts } from '@tanstack/react-router'
 
 import appCss from '../styles.css?url'
+// The heading font, fetched with the page: the big headings are what the
+// first screen shows, and they wait for it.
+import displayFont from '@fontsource/gloock/files/gloock-latin-400-normal.woff2?url'
 import { site } from '@/content/site'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
@@ -18,6 +21,7 @@ export const Route = createRootRoute({
       { name: 'description', content: site.description },
     ],
     links: [
+      { rel: 'preload', href: displayFont, as: 'font', type: 'font/woff2', crossOrigin: 'anonymous' },
       { rel: 'stylesheet', href: appCss },
       { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' },
     ],

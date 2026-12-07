@@ -20,6 +20,8 @@ any static host and needs no server.
   Radix (button, accordion, sheet)
 - [Nitro](https://nitro.build) as the server build; prerendering writes
   every page to `.output/public`
+- Photos as JPEG in `src/assets/`, turned into WebP in three widths at
+  build time (`vite-imagetools`)
 - No server code: no server functions, no login, no database. Booking
   works by email (a prepared `mailto:` link)
 
@@ -48,7 +50,7 @@ All texts are in `src/content/`, one file per page; the pages in
 | Meals, the week's dinners, producers | `src/content/kitchen.ts` |
 | Hikes and tours, summer and winter | `src/content/valley.ts` |
 | Seasons, booking steps, getting here, questions | `src/content/stay.ts` |
-| Photos and their alt texts | `src/assets/` and `src/content/images.ts` |
+| Photos and their alt texts | the JPEG in `src/assets/`, one line in `src/content/images.ts` |
 | Colours and fonts | `src/styles.css` (the `@theme` block at the top) |
 
 ## How the pages become static

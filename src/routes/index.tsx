@@ -35,6 +35,7 @@ function HomePage() {
       <section className="relative isolate flex min-h-[100svh] flex-col justify-end overflow-hidden bg-pine-deep text-paper">
         <Photo name={hero.image} priority className="absolute inset-0 -z-10" />
         <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-b from-granite/55 via-granite/10 to-granite/75" />
+        <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-r from-granite/70 via-granite/30 to-transparent lg:via-granite/20" />
         <div className="frame pt-40 pb-10">
           <p className="text-xs font-semibold uppercase tracking-[0.26em] text-paper/85">{hero.eyebrow}</p>
           <h1 className="mt-6 max-w-5xl text-[clamp(3rem,8vw,7.5rem)] leading-[1.02]">
@@ -105,7 +106,7 @@ function HomePage() {
           <div className="mt-16 grid gap-6 lg:grid-cols-2">
             {seasons.items.map((s) => (
               <article key={s.name} className="relative isolate flex min-h-[34rem] flex-col justify-end overflow-hidden bg-granite p-8 text-paper sm:p-10">
-                <Photo name={s.image} className="absolute inset-0 -z-10" />
+                <Photo name={s.image} sizes="(min-width: 1024px) 50vw, 100vw" className="absolute inset-0 -z-10" />
                 <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-granite/85 via-granite/25 to-transparent" />
                 <p className="text-xs font-semibold uppercase tracking-[0.22em] text-paper/85">{s.dates}</p>
                 <h3 className="mt-3 text-5xl">{s.name}</h3>
@@ -121,7 +122,7 @@ function HomePage() {
       <section className="bg-pine text-paper">
         <div className="frame grid items-center gap-12 py-24 sm:py-32 lg:grid-cols-12">
           <div className="aspect-[4/5] overflow-hidden lg:col-span-5">
-            <Photo name={kitchen.image} />
+            <Photo name={kitchen.image} sizes="(min-width: 1024px) 40vw, 100vw" />
           </div>
           <div className="lg:col-span-6 lg:col-start-7">
             <SectionLabel n={4} className="text-[#e8c39a]">{kitchen.label}</SectionLabel>

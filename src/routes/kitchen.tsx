@@ -60,7 +60,7 @@ function KitchenPage() {
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-stone">{stube.text}</p>
         </div>
         <div className="aspect-[3/2] overflow-hidden bg-muted lg:col-span-6 lg:col-start-7">
-          <Photo name={stube.image} />
+          <Photo name={stube.image} sizes="(min-width: 1024px) 50vw, 100vw" />
         </div>
       </section>
 

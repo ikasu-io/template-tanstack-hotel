@@ -6,8 +6,9 @@ site. They do not show real places or people.
 - **Model:** Google Gemini (image generation), December 2026
 - **Prompts:** one shared style description plus one prompt per image,
   kept in the maintainer's brief for this template
-- **Processing:** cropped to their aspect ratio, scaled to at most 1600 px
-  wide and saved as WebP
+- **Processing:** cropped to their aspect ratio and scaled to at most
+  1600 px wide; the build converts them to WebP in three widths
+  (`vite-imagetools`)
 - **Licence:** like the rest of this repository, the images are under the
   [MIT licence](LICENSE). You may use, change and redistribute them,
   including in your own site.

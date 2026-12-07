@@ -13,7 +13,7 @@ export function RoomCard({ room, index }: { room: Room; index?: number }) {
       className="group block rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4 focus-visible:ring-offset-background"
     >
       <div className="relative aspect-[4/3] overflow-hidden bg-muted">
-        <Photo name={room.image} className="transition-transform duration-700 ease-out group-hover:scale-[1.04]" />
+        <Photo name={room.image} sizes="(min-width: 768px) 45vw, 100vw" className="transition-transform duration-700 ease-out group-hover:scale-[1.04]" />
         {index !== undefined && (
           <span className="absolute left-4 top-4 rounded-full bg-paper/90 px-3 py-1 text-xs font-semibold tabular-nums text-granite">
             {String(index + 1).padStart(2, '0')}

@@ -3,6 +3,7 @@ import { tanstackStart } from '@tanstack/react-start/plugin/vite'
 import viteReact from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { nitro } from 'nitro/vite'
+import { imagetools } from 'vite-imagetools'
 
 // TanStack Start renders each page on the server; with `prerender` it does
 // so once at build time and writes the HTML of every page to .output/public.
@@ -14,6 +15,8 @@ export default defineConfig({
   resolve: { tsconfigPaths: true },
   plugins: [
     tailwindcss(),
+    // Photos in src/assets/ → WebP in three widths (see src/content/images.ts)
+    imagetools(),
     tanstackStart({
       prerender: {
         enabled: true,

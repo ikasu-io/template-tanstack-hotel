@@ -73,7 +73,7 @@ function ValleyPage() {
             {valley.house.items.map((item) => (
               <article key={item.name}>
                 <div className="aspect-[4/3] overflow-hidden bg-muted">
-                  <Photo name={item.image} />
+                  <Photo name={item.image} sizes="(min-width: 768px) 50vw, 100vw" />
                 </div>
                 <h3 className="mt-6 text-3xl">{item.name}</h3>
                 <p className="mt-3 max-w-md leading-relaxed text-stone">{item.text}</p>
