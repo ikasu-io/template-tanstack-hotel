@@ -1,0 +1,42 @@
+{
+  "name": "template-tanstack-hotel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Berghaus Kargrat — a fictional mountain hotel website built with TanStack Start, prerendered to static HTML",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "engines": {
+    "node": ">=22.22"
+  },
+  "dependencies": {
+    "@fontsource-variable/hanken-grotesk": "^5.3.1",
+    "@fontsource/gloock": "^5.3.1",
+    "@radix-ui/react-accordion": "^1.3.3",
+    "@radix-ui/react-dialog": "^1.3.3",
+    "@radix-ui/react-slot": "^1.5.2",
+    "@tanstack/react-router": "^1.171.0",
+    "@tanstack/react-start": "^1.170.1",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.88.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "nitro": "^3.0.261103-rc",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

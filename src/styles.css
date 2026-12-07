@@ -1,0 +1,80 @@
+/* Tailwind looks for class names in src/ only. Without source(none) it
+   would also pick up strings from the server bundle, and the server's
+   stylesheet would differ from the browser's: the prerendered pages would
+   link a file that is not in .output/public. */
+@import 'tailwindcss' source(none);
+@source '../src';
+@import '@fontsource/gloock/latin.css';
+@import '@fontsource-variable/hanken-grotesk/wght.css';
+
+/* Colours and fonts of the whole site. The shadcn names (background,
+   primary, muted …) point at the house colours, so the components in
+   src/components/ui follow along. */
+@theme {
+  --font-display: 'Gloock', Georgia, serif;
+  --font-sans: 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
+
+  --color-snow: #f4f1ea;
+  --color-paper: #fbf9f4;
+  --color-granite: #23272a;
+  --color-stone: #575c60;
+  --color-larch: #8a5a2b;
+  --color-pine: #2e4638;
+  --color-pine-deep: #1f3127;
+  --color-glow: #d9785b;
+  --color-mist: #dce3e1;
+  --color-line: #d9d2c4;
+
+  --color-background: var(--color-snow);
+  --color-foreground: var(--color-granite);
+  --color-primary: var(--color-pine);
+  --color-primary-foreground: var(--color-paper);
+  --color-muted: #ebe6db;
+  --color-muted-foreground: var(--color-stone);
+  --color-border: var(--color-line);
+  --color-ring: var(--color-glow);
+
+  --animate-accordion-down: accordion-down 0.25s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+
+  @keyframes accordion-down {
+    from { height: 0; }
+    to { height: var(--radix-accordion-content-height); }
+  }
+  @keyframes accordion-up {
+    from { height: var(--radix-accordion-content-height); }
+    to { height: 0; }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background font-sans text-foreground;
+  }
+  ::selection {
+    background: var(--color-glow);
+    color: var(--color-paper);
+  }
+  h1, h2, h3 {
+    @apply font-display font-normal;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@utility frame {
+  @apply mx-auto w-full max-w-[88rem] px-5 sm:px-8 lg:px-12;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
