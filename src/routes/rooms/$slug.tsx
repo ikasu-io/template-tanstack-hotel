@@ -43,7 +43,7 @@ function RoomPage() {
           <div className="mt-8 grid gap-8 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-7">
               <SectionLabel>{room.kicker}</SectionLabel>
-              <h1 className="mt-6 text-[clamp(2.8rem,6vw,5.2rem)] leading-[1.02]">{room.name}</h1>
+              <h1 className="mt-6 text-[clamp(2.8rem,6vw,5.2rem)] leading-[1.06]">{room.name}</h1>
             </div>
             <p className="max-w-lg text-lg leading-relaxed text-stone lg:col-span-5 lg:pb-3">{room.summary}</p>
           </div>

@@ -38,7 +38,7 @@ function HomePage() {
         <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-r from-granite/70 via-granite/30 to-transparent lg:via-granite/20" />
         <div className="frame pt-40 pb-10">
           <p className="text-xs font-semibold uppercase tracking-[0.26em] text-paper/85">{hero.eyebrow}</p>
-          <h1 className="mt-6 max-w-5xl text-[clamp(3rem,8vw,7.5rem)] leading-[1.02]">
+          <h1 className="mt-6 max-w-5xl text-[clamp(3rem,8vw,7.5rem)] leading-[1.06]">
             {hero.title}
             <br />
             <span className="text-[#f3c3a8]">{hero.titleAccent}</span>
